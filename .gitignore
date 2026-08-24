@@ -1,0 +1,59 @@
+# Eclipse Workspace
+.metadata/
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.settings/
+.classpath
+.project
+
+# VS Code
+.vscode/
+
+# Spring Tool Suite
+.apt_generated/
+.factorypath
+.springBeans
+.sts4-cache/
+
+# Logs
+*.log
+logs/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Java
+*.class
+
+# Temporary Files
+temp/
+tmp/
+
+# Environment Files
+.env
+
+# Build Files
+build/
+out/
+
+# Dependency Directories
+node_modules/
+
+# Spring Initializr
+HELP.md
+
+# Ignore target folders in all microservices
+**/target/
